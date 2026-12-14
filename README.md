@@ -1,6 +1,6 @@
 # Useful AutoCAD and BricsCAD Routines
 
-A small collection of LISP and VBA routines I use in AutoCAD and BricsCAD. Some are my own and some were written by other people. Third-party files keep their original headers, and their copyright stays with their authors.
+A small collection of LISP and VBA routines I use in AutoCAD and BricsCAD. Some are my own (GridRect and GraphToCAD) and some were written by other people. Third-party files keep their original headers, and their copyright stays with their authors.
 
 ## Routines
 
@@ -9,9 +9,9 @@ A small collection of LISP and VBA routines I use in AutoCAD and BricsCAD. Some 
 | [tlen.lsp](tlen.lsp) | `TLEN` | Adds up the total length of the selected lines, arcs, circles, polylines, splines and ellipses. | Tee Square Graphics, 1998 (from the file header) | — |
 | [CountV1-5.lsp](BlockCounterTable/CountV1-5.lsp) | `BLKCOUNT`, `BLKCOUNTSETTINGS` | Counts standard and dynamic blocks and writes the result to the command line, a text or CSV file, or a table. | Lee Mac, version 1.5 (from the file header) | [lee-mac.com/blockcounter.html](https://www.lee-mac.com/blockcounter.html) |
 | [ZZTin.lsp](BricsCAD_Civil/Z_Scale_TIN/ZZTin.lsp) | `ZZTIN` | Copies BricsCAD TIN surfaces and scales their elevations (Z values) by a factor. | CAD Concepts, 2021 (from the file header) | [cadconcepts.co.nz](https://www.cadconcepts.co.nz/resources/z-scale-tin-surfaces) |
-| [GridRect_AutoCAD.LSP](Grid/GridRect_AutoCAD.LSP) | `GRIDRECT` | Draws a coordinate grid with north and east labels inside a rectangle. | Not stated in the file | — |
-| [GridRect_BricsCAD.LSP](Grid/GridRect_BricsCAD.LSP) | `CND` | BricsCAD version of the grid routine. | Not stated in the file | — |
-| [ModuloImportarGraficos.bas](GraphToCAD/ModuloImportarGraficos.bas) | `ImportarGraficos` (VBA) | Turns graphs from Excel spreadsheets into CAD entities, such as SPT survey graphs. | Not stated in the file | [Video](https://youtu.be/GT8lHj-xg6k) |
+| [GridRect_AutoCAD.LSP](Grid/GridRect_AutoCAD.LSP) | `GRIDRECT` | Draws a coordinate grid with north and east labels inside a rectangle. | Felipe Brandão (me) | — |
+| [GridRect_BricsCAD.LSP](Grid/GridRect_BricsCAD.LSP) | `CND` | BricsCAD version of the grid routine. | Felipe Brandão (me) | — |
+| [ModuloImportarGraficos.bas](GraphToCAD/ModuloImportarGraficos.bas) | `ImportarGraficos` (VBA) | Turns graphs from Excel spreadsheets into CAD entities, such as SPT survey graphs. | Felipe Brandão (me) | [Video](https://youtu.be/GT8lHj-xg6k) |
 
 Each folder has its own README with more detail and pictures.
 

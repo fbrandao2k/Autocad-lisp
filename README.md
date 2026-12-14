@@ -11,7 +11,7 @@ A small collection of LISP and VBA routines I use in AutoCAD and BricsCAD. Some 
 | [ZZTin.lsp](BricsCAD_Civil/Z_Scale_TIN/ZZTin.lsp) | `ZZTIN` | Copies BricsCAD TIN surfaces and scales their elevations (Z values) by a factor. | CAD Concepts, 2021 (from the file header) | [cadconcepts.co.nz](https://www.cadconcepts.co.nz/resources/z-scale-tin-surfaces) |
 | [GridRect_AutoCAD.LSP](Grid/GridRect_AutoCAD.LSP) | `GRIDRECT` | Draws a coordinate grid with north and east labels inside a rectangle. | Felipe Brandão (me) | — |
 | [GridRect_BricsCAD.LSP](Grid/GridRect_BricsCAD.LSP) | `CND` | BricsCAD version of the grid routine. | Felipe Brandão (me) | — |
-| [ModuloImportarGraficos.bas](GraphToCAD/ModuloImportarGraficos.bas) | `ImportarGraficos` (VBA) | Turns graphs from Excel spreadsheets into CAD entities, such as SPT survey graphs. | Felipe Brandão (me) | [Video](https://youtu.be/GT8lHj-xg6k) |
+| [ModuloImportarGraficos.bas](GraphToCAD/ModuloImportarGraficos.bas) | `ImportarGraficos` (VBA) | Turns graphs from Excel spreadsheets into CAD entities, such as SPT survey graphs. | Felipe Brandão (me) | [Video](https://www.youtube.com/watch?v=GT8lHj-xg6k) |
 
 Each folder has its own README with more detail and pictures.
 
@@ -36,6 +36,14 @@ To load a routine every time the program starts, add it to the **Startup Suite**
 Download it from [Lee Mac's site](https://www.lee-mac.com/blockcounter.html). I don't host a copy here.
 
 ![Count](https://github.com/user-attachments/assets/fc3c3e1c-3e1f-4e98-a66c-587e94ff490d)
+
+## GraphToCAD: Excel Charts to CAD Entities
+
+[Video walkthrough](https://www.youtube.com/watch?v=GT8lHj-xg6k) (in Spanish, recorded in BricsCAD).
+
+- You pick an Excel file and the chart you want, and the chart is drawn in the drawing as lines, point symbols and text.
+- Each kind of data goes on its own layer, such as `graph_borders`, `graph_grid`, `graph_x_Axis`, `graph_y_Axis` and `graph_Texts_Axis`, plus `graph_Lines_`, `graph_points_symbol_` and `graph_Texts_Points_` layers for each data series. You can then set the color and line type of each layer.
+- The example in the video is a borehole log with SPT blow counts, core recovery and RQD.
 
 ## Credits
 

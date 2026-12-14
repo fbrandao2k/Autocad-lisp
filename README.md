@@ -7,7 +7,7 @@ A small collection of LISP and VBA routines I use in AutoCAD and BricsCAD. Some 
 | Routine | Command | What it does | Author | Original |
 |---|---|---|---|---|
 | [tlen.lsp](tlen.lsp) | `TLEN` | Adds up the total length of the selected lines, arcs, circles, polylines, splines and ellipses. | Tee Square Graphics, 1998 (from the file header) | — |
-| [CountV1-5.lsp](BlockCounterTable/CountV1-5.lsp) | `BLKCOUNT`, `BLKCOUNTSETTINGS` | Counts standard and dynamic blocks and writes the result to the command line, a text or CSV file, or a table. | Lee Mac, version 1.5 (from the file header) | [lee-mac.com/blockcounter.html](https://www.lee-mac.com/blockcounter.html) |
+| Block Counter (not in this repository) | `BLKCOUNT`, `BLKCOUNTSETTINGS` | Counts standard and dynamic blocks and writes the result to the command line, a text or CSV file, or a table. | Lee Mac | [lee-mac.com/blockcounter.html](https://www.lee-mac.com/blockcounter.html) |
 | [ZZTin.lsp](BricsCAD_Civil/Z_Scale_TIN/ZZTin.lsp) | `ZZTIN` | Copies BricsCAD TIN surfaces and scales their elevations (Z values) by a factor. | CAD Concepts, 2021 (from the file header) | [cadconcepts.co.nz](https://www.cadconcepts.co.nz/resources/z-scale-tin-surfaces) |
 | [GridRect_AutoCAD.LSP](Grid/GridRect_AutoCAD.LSP) | `GRIDRECT` | Draws a coordinate grid with north and east labels inside a rectangle. | Felipe Brandão (me) | — |
 | [GridRect_BricsCAD.LSP](Grid/GridRect_BricsCAD.LSP) | `CND` | BricsCAD version of the grid routine. | Felipe Brandão (me) | — |
@@ -33,12 +33,14 @@ To load a routine every time the program starts, add it to the **Startup Suite**
 
 ## Block Counter with Table
 
+Download it from [Lee Mac's site](https://www.lee-mac.com/blockcounter.html). I don't host a copy here.
+
 ![Count](https://github.com/user-attachments/assets/fc3c3e1c-3e1f-4e98-a66c-587e94ff490d)
 
 ## Credits
 
 - **tlen.lsp:** © 1998 Tee Square Graphics.
-- **CountV1-5.lsp:** © 2014 Lee Mac, [www.lee-mac.com](https://www.lee-mac.com). See Lee Mac's [terms of use](https://www.lee-mac.com/terms.html).
+- **Block Counter:** Lee Mac, [www.lee-mac.com](https://www.lee-mac.com), linked rather than copied, as his [terms of use](https://www.lee-mac.com/terms.html) prefer.
 - **ZZTin.lsp:** CAD Concepts, [www.cadconcepts.co.nz](https://www.cadconcepts.co.nz).
 
 If you are the author of a routine here and want a credit changed or the file removed, please [open an issue](https://github.com/fbrandao2k/Autocad-lisp/issues).
